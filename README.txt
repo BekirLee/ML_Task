@@ -1,4 +1,5 @@
 MACHINE LEARNING PROJECT PACKAGE
+Student: Nihad Bakirli ; Group: M666i2
 ================================
 
 Included:
