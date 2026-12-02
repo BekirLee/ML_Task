@@ -1,0 +1,212 @@
+{
+  "rows": 569,
+  "features": 30,
+  "malignant_count": 212,
+  "benign_count": 357,
+  "missing_values": 0,
+  "train_size": 398,
+  "validation_size": 85,
+  "test_size": 86,
+  "baseline": {
+    "Recall": 0.0,
+    "Precision": 0.0,
+    "F1": 0.0,
+    "ROC-AUC": 0.5
+  },
+  "selected_model": "Logistic Regression",
+  "best_parameters": {
+    "model__C": "1"
+  },
+  "test_metrics": {
+    "Selected model": "Logistic Regression",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Brier score": 0.008217891514418674,
+    "Confusion matrix": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        32
+      ]
+    ]
+  },
+  "learning_curve": {
+    "sizes": [
+      77,
+      154,
+      231,
+      308,
+      386
+    ],
+    "train_mean": [
+      1.0,
+      0.9969230769230769,
+      0.9847889322882418,
+      0.9710044091328498,
+      0.9708333333333332
+    ],
+    "train_std": [
+      0.0,
+      0.006153846153846132,
+      0.005271238826219984,
+      0.008930158017473589,
+      0.005196746370519345
+    ],
+    "validation_mean": [
+      0.9111111111111111,
+      0.9277777777777778,
+      0.9388888888888889,
+      0.9388888888888889,
+      0.9277777777777778
+    ],
+    "validation_std": [
+      0.07328281087929399,
+      0.07576767609436585,
+      0.04082482904638628,
+      0.05665577237325315,
+      0.07777777777777777
+    ]
+  },
+  "top_features": [
+    {
+      "Feature": "worst texture",
+      "Importance mean": 0.0875,
+      "Importance std": 0.03061862178478973
+    },
+    {
+      "Feature": "worst symmetry",
+      "Importance mean": 0.0609375,
+      "Importance std": 0.0120017902310447
+    },
+    {
+      "Feature": "worst concavity",
+      "Importance mean": 0.05625,
+      "Importance std": 0.018750000000000003
+    },
+    {
+      "Feature": "worst fractal dimension",
+      "Importance mean": 0.040625,
+      "Importance std": 0.017399263633843816
+    },
+    {
+      "Feature": "mean concavity",
+      "Importance mean": 0.0390625,
+      "Importance std": 0.019452968121857393
+    },
+    {
+      "Feature": "worst concave points",
+      "Importance mean": 0.0375,
+      "Importance std": 0.021194781197266463
+    },
+    {
+      "Feature": "mean concave points",
+      "Importance mean": 0.034375,
+      "Importance std": 0.025958199571618986
+    },
+    {
+      "Feature": "worst radius",
+      "Importance mean": 0.0234375,
+      "Importance std": 0.01675594577306814
+    },
+    {
+      "Feature": "worst smoothness",
+      "Importance mean": 0.0234375,
+      "Importance std": 0.013531646934131853
+    },
+    {
+      "Feature": "concave points error",
+      "Importance mean": 0.01875,
+      "Importance std": 0.015309310892394864
+    }
+  ],
+  "false_negatives": 0,
+  "false_positives": 0,
+  "model_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "CV recall mean": 0.9526436781609195,
+      "CV recall std": 0.016726408978005758,
+      "Validation recall": 0.90625,
+      "Validation precision": 1.0,
+      "Validation F1": 0.9508196721311475,
+      "Validation ROC-AUC": 0.9964622641509434,
+      "Best parameters": "{'model__C': 1}"
+    },
+    {
+      "Model": "SVM",
+      "CV recall mean": 0.9526436781609195,
+      "CV recall std": 0.016726408978005758,
+      "Validation recall": 0.90625,
+      "Validation precision": 1.0,
+      "Validation F1": 0.9508196721311475,
+      "Validation ROC-AUC": 0.9893867924528302,
+      "Best parameters": "{'model__C': 1, 'model__gamma': 'scale', 'model__kernel': 'linear'}"
+    },
+    {
+      "Model": "KNN",
+      "CV recall mean": 0.9250574712643678,
+      "CV recall std": 0.05112242603965709,
+      "Validation recall": 0.90625,
+      "Validation precision": 1.0,
+      "Validation F1": 0.9508196721311475,
+      "Validation ROC-AUC": 0.9775943396226416,
+      "Best parameters": "{'model__n_neighbors': 7, 'model__weights': 'uniform'}"
+    },
+    {
+      "Model": "Random Forest",
+      "CV recall mean": 0.9181609195402298,
+      "CV recall std": 0.052166182619234135,
+      "Validation recall": 0.875,
+      "Validation precision": 1.0,
+      "Validation F1": 0.9333333333333333,
+      "Validation ROC-AUC": 0.9941037735849056,
+      "Best parameters": "{'model__class_weight': None, 'model__max_depth': None, 'model__min_samples_leaf': 2, 'model__n_estimators': 150}"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV recall mean": 0.9181609195402298,
+      "CV recall std": 0.052166182619234135,
+      "Validation recall": 0.875,
+      "Validation precision": 1.0,
+      "Validation F1": 0.9333333333333333,
+      "Validation ROC-AUC": 0.9905660377358492,
+      "Best parameters": "{'model__learning_rate': 0.1, 'model__max_depth': 1, 'model__n_estimators': 200}"
+    }
+  ],
+  "calibration_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Version": "Uncalibrated",
+      "Brier score": 0.02489024966321752,
+      "Log loss": 0.08475815914697445,
+      "ROC-AUC": 0.9964622641509434
+    },
+    {
+      "Model": "Logistic Regression",
+      "Version": "Sigmoid calibrated",
+      "Brier score": 0.032281157577420866,
+      "Log loss": 0.1248904875927961,
+      "ROC-AUC": 0.9964622641509434
+    },
+    {
+      "Model": "Random Forest",
+      "Version": "Uncalibrated",
+      "Brier score": 0.037008420535621665,
+      "Log loss": 0.1266693524553431,
+      "ROC-AUC": 0.9941037735849056
+    },
+    {
+      "Model": "Random Forest",
+      "Version": "Sigmoid calibrated",
+      "Brier score": 0.039827349327065144,
+      "Log loss": 0.14985778883286574,
+      "ROC-AUC": 0.9923349056603774
+    }
+  ]
+}

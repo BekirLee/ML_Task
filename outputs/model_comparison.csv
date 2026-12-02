@@ -1,0 +1,6 @@
+Model,CV recall mean,CV recall std,Validation recall,Validation precision,Validation F1,Validation ROC-AUC,Best parameters
+Logistic Regression,0.9526436781609195,0.016726408978005758,0.90625,1.0,0.9508196721311475,0.9964622641509434,{'model__C': 1}
+SVM,0.9526436781609195,0.016726408978005758,0.90625,1.0,0.9508196721311475,0.9893867924528302,"{'model__C': 1, 'model__gamma': 'scale', 'model__kernel': 'linear'}"
+KNN,0.9250574712643678,0.05112242603965709,0.90625,1.0,0.9508196721311475,0.9775943396226416,"{'model__n_neighbors': 7, 'model__weights': 'uniform'}"
+Random Forest,0.9181609195402298,0.052166182619234135,0.875,1.0,0.9333333333333333,0.9941037735849056,"{'model__class_weight': None, 'model__max_depth': None, 'model__min_samples_leaf': 2, 'model__n_estimators': 150}"
+Gradient Boosting,0.9181609195402298,0.052166182619234135,0.875,1.0,0.9333333333333333,0.9905660377358492,"{'model__learning_rate': 0.1, 'model__max_depth': 1, 'model__n_estimators': 200}"
